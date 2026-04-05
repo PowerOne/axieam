@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Enterprise collaboration</title>
+  <desc id="desc">Abstract illustration with charts and connected nodes</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#ccfbf1"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#004AAD"/>
+      <stop offset="100%" stop-color="#00BFA6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="120" y="320" width="80" height="180" rx="8" fill="url(#bar)" opacity="0.9"/>
+  <rect x="220" y="260" width="80" height="240" rx="8" fill="#004AAD" opacity="0.85"/>
+  <rect x="320" y="200" width="80" height="300" rx="8" fill="#00BFA6" opacity="0.9"/>
+  <rect x="420" y="280" width="80" height="220" rx="8" fill="#F5A623" opacity="0.85"/>
+  <circle cx="600" cy="200" r="48" fill="#004AAD" opacity="0.2"/>
+  <circle cx="640" cy="160" r="32" fill="#00BFA6" opacity="0.35"/>
+  <circle cx="560" cy="240" r="24" fill="#F5A623" opacity="0.4"/>
+  <path d="M120 140 L680 140" stroke="#004AAD" stroke-width="3" opacity="0.25" stroke-dasharray="12 8"/>
+  <path d="M120 180 L640 180" stroke="#00BFA6" stroke-width="2" opacity="0.3" stroke-dasharray="8 10"/>
+</svg>
