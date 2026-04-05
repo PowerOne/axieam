@@ -134,8 +134,6 @@ export default function ContactForm() {
               name="demo-request"
               method="POST"
               action="/"
-              data-netlify="true"
-              data-netlify-honeypot="bot-field"
               onSubmit={handleDemoSubmit}
               className="mt-8 space-y-5"
               noValidate={!useNetlifyForms}
